@@ -1,4 +1,4 @@
-# ⚡ EVENTHUB — Smart Event Management System (EMS 2.0)
+# ⚡ HACKPASS — Smart Event Management System (EMS 2.0)
 ### Official Centralized Event Ecosystem for **HACK4TECH (H4T)**
 #### GLA University (NAAC A+ Accredited) • Office of Students' Welfare
 
